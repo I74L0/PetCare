@@ -29,9 +29,9 @@ Antes de começar, certifique-se de ter o seguinte instalado em sua máquina:
 
 ## 🏃 Como rodar o projeto localmente
 
-1. **Clone o repositório** (se aplicável)
+1. **Clone o repositório**
    ```bash
-   git clone <URL_DO_SEU_REPOSITORIO>
+   git clone https://github.com/I74L0/PetCare
    cd PetCare+
    ```
 
